@@ -438,7 +438,8 @@ Selby](https://github.com/Selbosh) · [Pere Moles
 Seró](https://github.com/peremoles) · [Julia
 Silge](https://github.com/juliasilge) · [Peter
 Slaughter](https://github.com/gothub) · [Mike
-Smith](https://github.com/grimbough) · [Tuija
+Smith](https://github.com/grimbough) · [Antoine
+Soetewey](https://github.com/AntoineSoetewey) · [Tuija
 Sonkkila](https://github.com/tts) · [Øystein
 Sørensen](https://github.com/osorensen) · [Jemma
 Stachelek](https://github.com/jsta) · [Aymeric

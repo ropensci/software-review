@@ -336,7 +336,8 @@ Koontz](https://github.com/mikoontz) · [Alexandros
 Kouretsis](https://github.com/AleKoure) · [Bianca
 Kramer](https://github.com/bmkramer) · [Rainer M
 Krug](https://github.com/rkrug) · [Robert
-Kubinec](https://github.com/saudiwin) · [Joshua
+Kubinec](https://github.com/saudiwin) · [Pascal
+Küng](https://github.com/Pascal-Kueng) · [Joshua
 Lambert](https://github.com/joshwlambert) · [Will
 Landau](https://github.com/wlandau) · [Sam
 Lapp](https://github.com/sammlapp) · [Erin

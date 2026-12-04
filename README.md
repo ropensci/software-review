@@ -137,7 +137,6 @@ Our current team of editors for software peer-review includes:
   Paulo - Institute of Energy and Environment;
 - [Ronny A. Hernández Mora](https://github.com/ronnyhdez);
 - [Joel Nitta](https://github.com/joelnitta), Chiba University;
-- [Lauren O’Brien](https://github.com/obrl-soil);
 - [Emily Riederer](https://github.com/emilyriederer), Capital One;
 - [Alec Robitaille](https://github.com/robitalec), Memorial University
   of Newfoundland and Labrador;
@@ -380,7 +379,8 @@ Nolte](https://github.com/smnnlt) · [Kari
 Norman](https://github.com/karinorman) · [Jakub
 Nowosad](https://github.com/Nowosad) · [Matt
 Nunes](https://github.com/nunesmatt) · [Daniel
-Nüst](https://github.com/nuest) · [Joseph
+Nüst](https://github.com/nuest) · [Lauren
+O’Brien](https://github.com/obrl-soil) · [Joseph
 O’Brien](https://github.com/jmobrien) · [Paul
 Oldham](https://github.com/poldham) · [Jeffrey C.
 Oliver](https://github.com/jcoliver) · [Samantha
@@ -556,6 +556,7 @@ And the following who have served as guest editors.
 - [Ana Laura Diedrichs](https://github.com/anadiedrichs), Universidad
   Tecnológica Nacional;
 - [Rohit Goswami](https://github.com/HaoZeke), University of Iceland;
+- [Lauren O’Brien](https://github.com/obrl-soil);
 - [Saras Windecker](https://github.com/smwindecker), Telethon Kids
   Institute;
 - [Hao Zhu](https://github.com/haozhu233), Tufts University.

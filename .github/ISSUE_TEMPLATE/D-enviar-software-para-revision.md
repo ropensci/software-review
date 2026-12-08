@@ -1,6 +1,6 @@
 ---
 name: Enviar software para revisión
-about: 🚨ESTOY DE VACACIONES -  NO TENDREMOS ACTIVIDADES EDITORIALES HASTA EL 4 DE ENERO DE 2027🚨 - Usa esta plantilla para enviar un software a revisar en Español (Experimental)
+about: Usa esta plantilla para enviar un software a revisar en Español (Experimental)
 ---
 
 <!---

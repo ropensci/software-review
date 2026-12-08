@@ -1,6 +1,6 @@
 ---
 name: Preguntar si el software está dentro del alcance de rOpenSci
-about: 🚨ESTOY DE VACACIONES -  NO TENDREMOS ACTIVIDADES EDITORIALES HASTA EL 4 DE ENERO DE 2027🚨 - ¿Quieres confirmar que tu paquete encaja en una revisión, o quieres enviar un paquete estadistico? Usa esta plantilla para obtener una repuesta por parte del equipo editorial en Español (Experimental)
+about: ¿Quieres confirmar que tu paquete encaja en una revisión, o quieres enviar un paquete estadistico? Usa esta plantilla para obtener una repuesta por parte del equipo editorial en Español (Experimental)
 labels: "0/presubmission"
 
 ---

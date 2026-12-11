@@ -1,6 +1,6 @@
 ---
 name: Enviar software para revisão 
-about: 🚨DE FÉRIAS - SEM NOVAS AÇÕES EDITORIAIS ATÉ 4 DE JANEIRO DE 2027🚨 - Use este modelo para enviar um software para revisão
+about: Use este modelo para enviar um software para revisão
 
 ---
 

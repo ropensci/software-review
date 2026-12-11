@@ -128,6 +128,3 @@ El proceso de revisión por pares de software de rOpenSci está a cargo de nuest
 editores y revisores especializados. 
 Puedes encontrar información sobre el equipo actual en nuestro [sitio web](https://ropensci.org/es/software-review/).
 El estado actual de la revisión por pares de software se puede consultar en nuestro [panel interactivo](https://ropensci-review-tools.github.io/dashboard/).
-
-
-Traducción realizada con la versión gratuita del traductor DeepL.com

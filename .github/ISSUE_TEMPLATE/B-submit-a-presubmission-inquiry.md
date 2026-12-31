@@ -1,7 +1,6 @@
 ---
 name: Submit a presubmission inquiry
-about: Not sure your software fits, or submitting a statistical package? Use this template to get a quick response from
-  the editors
+about: Use this template to start the process of submitting standard or statistical software for review.
 labels: "0/presubmission"
 
 ---

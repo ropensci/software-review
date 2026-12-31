@@ -1,6 +1,7 @@
 ---
 name: Enviar software para revisión
-about: Usa esta plantilla para enviar un software a revisar en Español (Experimental)
+about: Usa esta plantilla para enviar un software a revisar en Español (Experimental) después de una consulta previa.
+labels: "0/editorial-team-prep"
 ---
 
 <!---

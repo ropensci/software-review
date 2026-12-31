@@ -1,6 +1,7 @@
 ---
 name: Enviar software para revisão 
-about: Use este modelo para enviar um software para revisão
+about: Use este modelo para enviar um software para revisão depois de uma consulta de pré-submissão.
+labels: "0/editorial-team-prep"
 
 ---
 

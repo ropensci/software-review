@@ -1,6 +1,7 @@
 ---
 name: Submit statistical software for review
-about: Use this template to submit statistical software for review
+about: Use this template to submit statistical software for review after a pre-submission.
+labels: "0/editorial-team-prep"
 
 ---
 
